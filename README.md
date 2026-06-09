@@ -1,8 +1,3 @@
-Here is a comprehensive and professional `README.md` file tailored specifically for your **Kinematic Coach AI** repository. It covers the project description, features, architecture, installation steps, and usage instructions based on the codebase you provided.
-
----
-
-```markdown
 # 🏋️‍♂️ Kinematic Coach AI
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue)
